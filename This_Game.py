@@ -1,5 +1,6 @@
 from Player import Player
 from Skills import Skills
+import random
 class GameAutoTurnbase:
     def __init__(self):
         self.player = Player()
@@ -13,6 +14,6 @@ class GameAutoTurnbase:
         else:
             print("End Pulling")
     def play(self):
-        self.trythis(len(self.keyskills) -1)
+        number = random.randint(1,2)#ลองเทส random
 game = GameAutoTurnbase()
 game.play()

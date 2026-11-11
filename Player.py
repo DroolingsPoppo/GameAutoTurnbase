@@ -15,3 +15,4 @@ class Player:
         multiply = n
         damage = multiply * self.matk
         return (damage)
+#ต้องแก้เพิ่มเติมเช่น การกำหนดค่าสเตตัสแบบสุ่มหรือกำหนดเอง
